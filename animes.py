@@ -37,12 +37,16 @@ class VetorAnimes:
 
 def bubble_sort(animes):
     n = len(animes)
+    rodou = 0
+
     for i in range(n):
         for j in range(0, n - i - 1):
+            rodou += 1
             if animes[j] > animes[j + 1]:
                 temp = animes[j]
                 animes[j] = animes[j + 1]
                 animes[j + 1] = temp
+    print(f'O bubble sort rodou {rodou} vezes até organizar tudo')
     return animes
 
 def particao(animes, inicio, final):
