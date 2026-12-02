@@ -62,15 +62,14 @@ while True:
     elif opcao == '3':
         livro = input('Digite o título de um livro cadastrado que você goste: ')
         if livro in grafo:
-            visitados = [livro]
-            print('Livros do mesmo gênero ligados a', livro, 'que você pode gostar:')
+            print('Livros do mesmo gênero de', livro, 'que você pode gostar:')
             for vizinho in grafo[livro]:
                 if vizinho not in visitados:
                     busca_p(grafo, vizinho)
         else:
-            print('Livro não encontrado.')
+            print('Livro não encontrado, tente novamente ;).')
     elif opcao == '4':
-        print('Programa encerrado.')
+        print('Obrigado, até logo!')
         break
     else:
-        print('Opção inválida.')
+        print('Opção inválida, tente novamente um número de 1 a 4.')
